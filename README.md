@@ -1,6 +1,6 @@
-### Thierno Hamidou DIALLO — Ingénieur Logiciel Fullstack Java / React
+### Thierno Hamidou DIALLO - Ingénieur Logiciel Fullstack Java / React
 
-Développeur Fullstack avec **5 ans d'expérience** (ex-Tech Lead d'une équipe de 3 développeurs), diplômé d'un **Master Informatique parcours Ingénierie Logicielle** (Université de Lorraine — 2e de promotion).  
+Développeur Fullstack avec **5 ans d'expérience** (ex-Tech Lead d'une équipe de 3 développeurs), diplômé d'un **Master Informatique parcours Ingénierie Logicielle** (Université de Lorraine - 2e de promotion).  
 Je conçois et exploite des applications métier de l'architecture (**Hexagonale, Clean Architecture, Microservices, APIs REST**) jusqu'au delivery (**CI/CD, conteneurs, observabilité**).
 
 #### Stack & domaines
