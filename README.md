@@ -1,20 +1,23 @@
-## Thierno Hamidou Diallo
+### Thierno Hamidou DIALLO — Ingénieur Logiciel Fullstack Java / React
 
-Ingénieur Logiciel Fullstack.  
-Je conçois des applications **scalables**, **sécurisées** et **maintenables** — de l’architecture (microservices, APIs) au delivery (CI/CD, conteneurs) — avec une forte exigence sur la **qualité** (TDD, SOLID/DDD), la **performance** et l’**observabilité** (logs, métriques, traces).
+Développeur Fullstack avec **5 ans d'expérience** (ex-Tech Lead d'une équipe de 3 développeurs), diplômé d'un **Master Informatique parcours Ingénierie Logicielle** (Université de Lorraine — 2e de promotion).  
+Je conçois et exploite des applications métier de l'architecture (**Hexagonale, Clean Architecture, Microservices, APIs REST**) jusqu'au delivery (**CI/CD, conteneurs, observabilité**).
 
-### Stack & domaines
-- **Backend** : Java (Spring Boot/Cloud), PHP (Symfony/Laravel), 
-- **Frontend** : React / Angular / Vue
-- **DevOps** : Docker, Kubernetes, CI/CD (GitHub Actions / GitLab CI), IaC (Terraform)
-- **Data** : PostgreSQL/MySQL/MS SQL, notions Hadoop/Spark
-- **Domaines** : cargo/logistique, SI/ERP, fintech/paiement, secteur public
+#### Stack & domaines
+- **Backend :** Java (21, 17, 11, 8), Spring Boot 3, Spring Security, Spring Cloud, JPA / Hibernate, OpenAPI / Swagger
+- **Frontend :** React.js, TypeScript, JavaScript (ES6+), Redux Toolkit, Tailwind CSS, Vue.js
+- **Data, Streaming & IAM :** PostgreSQL, MySQL, Liquibase, Apache Kafka, Redis, MongoDB, Keycloak (SSO, OAuth2 / OIDC, JWT, RBAC)
+- **Qualité, DevOps & Run :** JUnit 5, Mockito, Testcontainers, Jest, SonarQube, Docker, Kubernetes, GitLab CI, GitHub Actions, Stack LGTM, ELK / Grafana
+- **Domaines :** secteur public, fintech / paiements, e-commerce / billetterie, logistique, SaaS & ERP
 
-### Ce que j’aime construire
-- Services robustes (contrats d’API, résilience, erreurs/timeout, versioning)
-- Pipelines fiables (build/test/deploy, release/rollback)
-- Systèmes observables et exploitables en production
+#### Ce que j'aime construire
+- Des services backend robustes (contrats d'API, transactions ACID, découplage événementiel Kafka)
+- Des interfaces métier maintenables et typées en React / TypeScript
+- Des pipelines CI/CD fiables (build, tests automatisés, qualimétrie, packaging Docker)
+- Des systèmes observables et exploitables en production (logs, métriques, traces)
 
-### Contact
-- LinkedIn : https://www.linkedin.com/in/thierno-hamidou-diallo-ba38a7203
-- Email : thdiallo.ie@gmail.com
+#### Contact
+- **Portfolio :** [portfolio.galyson.com](https://portfolio.galyson.com)
+- **LinkedIn :** [linkedin.com/in/hamidou-ie](https://linkedin.com/in/hamidou-ie)
+- **Email :** thdiallo.ie@gmail.com
+- **Disponibilité :** Immédiate (CDI / CDD / Freelance — Mobilité France & Luxembourg)
